@@ -12,6 +12,7 @@ export default function About() {
 
       <div className="prose-grid">
         <h2>
+          <br/>
           디자인을 화면으로 구현하며
           <br />
           성장하는 웹디자이너 · 웹퍼블리셔입니다.
