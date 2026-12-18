@@ -3,6 +3,78 @@ const BASE = import.meta.env.BASE_URL
 
 export const projects = [
   {
+    slug: 'kinetic',
+    period: '2026.11 ~ 2026.12',
+    title: 'KINETIC',
+    categories: ['Personal', 'Brand'],
+    type: '스포츠 브랜드 및 운동 커뮤니티 웹사이트',
+    description: 'MOVE BEYOND LIMITS',
+    image: `${BASE}images/kinetic-thumbnail.webp`,
+    alt: '도시에서 함께 달리는 러너들의 KINETIC 프로젝트 썸네일',
+    introduction: 'KINETIC은 운동을 통해 자신의 한계를 넘어서는 경험을 제안하는 가상의 스포츠 브랜드이자 운동 커뮤니티 플랫폼입니다.',
+    colors: [],
+    tools: ['React', 'JavaScript', 'CSS', 'GitHub Pages'],
+    fullImage: `${BASE}images/kinetic-thumbnail.webp`,
+    websiteUrl: 'https://2seula-a.github.io/kinetic/',
+    caseStudy: {
+      projectName: 'KINETIC',
+      projectType: '스포츠 브랜드 및 운동 커뮤니티 웹사이트',
+      objective: 'MOVE BEYOND LIMITS — 운동을 통해 자신의 한계를 넘어서는 경험을 제안하는 브랜드 및 커뮤니티 플랫폼',
+      role: '개인 프로젝트 100% · 브랜드 기획, UI/UX 디자인, 반응형 웹 개발, AI 이미지 및 캠페인 영상 제작',
+      backgroundTitle: 'BACKGROUND & GOAL',
+      backgroundHeading: '프로젝트 소개 및 기획 방향',
+      background: '운동 프로그램, 챌린지, 커뮤니티, 브랜드 굿즈, 저널 콘텐츠를 하나의 플랫폼으로 구성했습니다.',
+      backgroundItems: [
+        '운동 프로그램과 챌린지',
+        '운동 커뮤니티',
+        '브랜드 굿즈와 저널 콘텐츠',
+      ],
+      strategyTitle: 'PROJECT SCOPE',
+      strategyHeading: '프로젝트 구성 및 제작 범위',
+      goals: [
+        { title: 'Brand', description: '가상의 스포츠 브랜드 KINETIC을 기획했습니다.' },
+        { title: 'Community', description: '운동 프로그램, 챌린지와 커뮤니티를 하나의 플랫폼으로 구성했습니다.' },
+        { title: 'Content', description: '브랜드 굿즈, 저널, AI 이미지와 캠페인 영상을 함께 제작했습니다.' },
+      ],
+      goalNote: '브랜드 기획부터 UI/UX 디자인, 반응형 웹 개발, AI 이미지 및 캠페인 영상 제작까지 개인 프로젝트로 진행했습니다.',
+      solutionHeading: '하나로 연결한 브랜드와 운동 경험',
+      solutions: [
+        {
+          title: '운동 프로그램과 챌린지',
+          problemLabel: 'CONTENT',
+          problem: '운동 프로그램과 챌린지 콘텐츠를 플랫폼 안에 구성했습니다.',
+        },
+        {
+          title: '커뮤니티와 브랜드 콘텐츠',
+          problemLabel: 'CONTENT',
+          problem: '커뮤니티, 브랜드 굿즈와 저널 콘텐츠를 하나의 웹사이트에서 확인할 수 있도록 구성했습니다.',
+        },
+        {
+          title: '반응형 브랜드 웹사이트',
+          problemLabel: 'PRODUCTION',
+          problem: 'React, JavaScript, CSS를 사용해 반응형 웹사이트를 개발하고 GitHub Pages에 배포했습니다.',
+        },
+      ],
+      designSystem: {
+        direction: 'MOVE BEYOND LIMITS 슬로건을 중심으로 스포츠 브랜드와 운동 커뮤니티의 콘텐츠를 구성했습니다.',
+        typography: 'KINETIC의 슬로건과 각 콘텐츠를 중심으로 정보 위계를 구성했습니다.',
+        ui: '운동 프로그램, 챌린지, 커뮤니티, 브랜드 굿즈와 저널 콘텐츠를 하나의 플랫폼에 배치했습니다.',
+        responsive: 'PC, 태블릿, 모바일에 대응하는 반응형 웹으로 개발했습니다.',
+      },
+      outcomes: [
+        '스포츠 브랜드와 운동 커뮤니티를 결합한 웹사이트 제작',
+        '운동 프로그램, 챌린지, 커뮤니티, 브랜드 굿즈와 저널 콘텐츠 구성',
+        'AI 이미지 및 캠페인 영상 제작',
+        'React 기반 반응형 웹 개발 및 GitHub Pages 배포',
+      ],
+      reflections: [
+        '브랜드 기획부터 UI/UX 디자인과 반응형 웹 개발까지 개인 프로젝트로 진행했습니다.',
+        'AI 이미지와 캠페인 영상을 포함한 브랜드 콘텐츠를 제작했습니다.',
+      ],
+      linkDescription: '실제 웹사이트에서 KINETIC의 운동 프로그램, 챌린지, 커뮤니티, 브랜드 굿즈와 저널 콘텐츠를 확인할 수 있습니다.',
+    },
+  },
+  {
     slug: 'little-joys',
     period: '2026.10.16 - 2026.11.04',
     title: 'LITTLE JOYS',
