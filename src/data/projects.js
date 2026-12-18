@@ -12,7 +12,7 @@ export const projects = [
     image: `${BASE}images/kinetic-thumbnail.webp`,
     alt: '도시에서 함께 달리는 러너들의 KINETIC 프로젝트 썸네일',
     introduction: 'KINETIC은 운동을 통해 자신의 한계를 넘어서는 경험을 제안하는 가상의 스포츠 브랜드이자 운동 커뮤니티 플랫폼입니다.',
-    colors: [],
+    colors: ['#060809', '#CAFF30', '#FFFFFF'],
     tools: ['React', 'JavaScript', 'CSS', 'GitHub Pages'],
     fullImage: `${BASE}images/kinetic-thumbnail.webp`,
     websiteUrl: 'https://2seula-a.github.io/kinetic/',
@@ -43,16 +43,19 @@ export const projects = [
           title: '운동 프로그램과 챌린지',
           problemLabel: 'CONTENT',
           problem: '운동 프로그램과 챌린지 콘텐츠를 플랫폼 안에 구성했습니다.',
+          image: `${BASE}images/kinetic-solution-01.webp`,
         },
         {
           title: '커뮤니티와 브랜드 콘텐츠',
           problemLabel: 'CONTENT',
           problem: '커뮤니티, 브랜드 굿즈와 저널 콘텐츠를 하나의 웹사이트에서 확인할 수 있도록 구성했습니다.',
+          image: `${BASE}images/kinetic-solution-02.webp`,
         },
         {
           title: '반응형 브랜드 웹사이트',
           problemLabel: 'PRODUCTION',
           problem: 'React, JavaScript, CSS를 사용해 반응형 웹사이트를 개발하고 GitHub Pages에 배포했습니다.',
+          image: `${BASE}images/kinetic-solution-03.webp`,
         },
       ],
       designSystem: {
