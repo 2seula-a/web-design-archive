@@ -16,6 +16,7 @@ export const projects = [
     tools: ['React', 'JavaScript', 'CSS', 'GitHub Pages'],
     fullImage: `${BASE}images/kinetic-thumbnail.webp`,
     websiteUrl: 'https://2seula-a.github.io/kinetic/',
+    notionUrl: 'https://app.notion.com/p/KINETIC-43a11c694e2a80509df1e57fa45ad7d5?pvs=21',
     caseStudy: {
       projectName: 'KINETIC',
       projectType: '스포츠 브랜드 및 운동 커뮤니티 웹사이트',
@@ -92,6 +93,7 @@ export const projects = [
     tools: ['React', 'Vite', 'JavaScript', 'CSS', 'Figma'],
     fullImage: `${BASE}images/little-joys.png`,
     websiteUrl: 'https://2seula-a.github.io/little-joys/',
+    notionUrl: 'https://app.notion.com/p/LITTLE-JOYS-40111c694e2a80af8009febee07b0dcc?pvs=21',
     caseStudy: {
       projectName: 'LITTLE JOYS',
       projectType: '감정 기반 인터랙티브 웹사이트',
@@ -163,6 +165,7 @@ export const projects = [
     tools: ['HTML', 'CSS', 'JavaScript', 'Figma'],
     fullImage: `${BASE}images/mailbox-110.png`,
     websiteUrl: 'https://2seula-a.github.io/mailbox-110/',
+    notionUrl: 'https://app.notion.com/p/110-40511c694e2a80019519fec9a9bf9ecf?pvs=21',
     caseStudy: {
       projectName: 'MAILBOX 110',
       projectType: '문학 작품 소개 반응형 랜딩페이지',
@@ -228,6 +231,7 @@ export const projects = [
   tools: ['React', 'Vite', 'JavaScript', 'CSS', 'Figma'],
   fullImage: `${BASE}images/elune.png`,
   websiteUrl: 'https://2seula-a.github.io/elune/',
+  notionUrl: 'https://app.notion.com/p/ELUNE-41111c694e2a805b8244e56bcecf5644?pvs=21',
   caseStudy: {
     projectName: 'ELUNE',
     projectType: '니치 향수 브랜드 반응형 웹사이트',
@@ -296,6 +300,7 @@ export const projects = [
   tools: ['React', 'Vite', 'JavaScript', 'CSS'],
   fullImage: `${BASE}images/Yeoul-Hospital.png`,
   websiteUrl: 'https://2seula-a.github.io/yeoul-hospital/',
+  notionUrl: 'https://app.notion.com/p/41111c694e2a80afab52e58cc56848fc?pvs=21',
   caseStudy: {
     projectName: 'YEOUL HOSPITAL',
     projectType: '의료기관 반응형 웹사이트',
@@ -386,7 +391,7 @@ export const projects = [
 },
 {
   slug: 'pureveil',
-  period: '2026.11.04 - 2026.진행중',
+  period: '2026.11.04 - 2026.11.13',
   title: 'PUREVEIL',
   categories: ['Personal', 'E-Commerce', 'Brand'],
   type: 'Skincare E-Commerce Website',
@@ -402,6 +407,7 @@ export const projects = [
   tools: ['React', 'Vite', 'JavaScript', 'CSS'],
   fullImage: `${BASE}images/PUREVEIL.png`,
   websiteUrl: 'https://2seula-a.github.io/pureveil/',
+  notionUrl: 'https://app.notion.com/p/PUREVEIL-41111c694e2a805aac55e7278e3767de?pvs=21',
   caseStudy: {
     projectName: 'PUREVEIL',
     projectType: '스킨케어 반응형 이커머스 웹사이트',
@@ -464,6 +470,7 @@ export const projects = [
     alt: '죽녹원 AI 숏폼 영상 썸네일',
     mediaType: 'video',
     videoUrl: `${BASE}videos/Bamboo.mp4`,
+    notionUrl: 'https://app.notion.com/p/AI-43c11c694e2a806ea4e9ddd58e993c9f?pvs=21',
     videoAspectRatio: '1536 / 1920',
     concept: 'Nature, Healing, Story — 울창한 대나무 숲과 자연 속 일상의 순간을 따뜻하고 평온한 분위기의 영상으로 표현했습니다.',
     tools: ['AI Image', 'AI Video', 'CapCut'],
@@ -481,6 +488,7 @@ export const projects = [
     alt: 'LIVI 텀블러 광고 영상 썸네일',
     mediaType: 'video',
     videoUrl: `${BASE}videos/livi.mp4`,
+    notionUrl: 'https://app.notion.com/p/LIVI-43c11c694e2a806b98bff99742717069?pvs=21',
     videoAspectRatio: '1536 / 1920',
     concept: 'Fresh, Active, Everyday — 일상 속 자연스러운 움직임과 산뜻한 분위기를 통해 제품의 실용성과 브랜드 감성을 전달했습니다.',
     tools: ['AI Image', 'AI Video', 'CapCut'],
@@ -504,6 +512,7 @@ export const projects = [
   tools: ['Figma', 'React', 'Vite', 'JavaScript', 'CSS'],
   fullImage: `${BASE}images/chalfit.png`,
   websiteUrl: 'https://s2oory25.github.io/team',
+  notionUrl: 'https://app.notion.com/p/ChalFit-43c11c694e2a80cbade8c9c232ec4dd5?pvs=21',
   figmaUrl: 'https://www.figma.com/design/MECClRXo7P17IzUJur7Iw3/-%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8--%EC%B0%B0%ED%95%8F?node-id=168-11221&t=qMZrvBYko4vObP1y-1',
   caseStudy: {
     projectName: 'CHALFIT',
@@ -591,6 +600,7 @@ export const projects = [
   tools: ['Figma', 'UI/UX Design', 'Responsive Design'],
   fullImage: `${BASE}images/notive.png`,
   previewUrl: `${BASE}figma-project/index.html`,
+  notionUrl: 'https://app.notion.com/p/NOTIVE-43c11c694e2a80f89f6ec170a03060c0?pvs=21',
   figmaUrl: 'https://www.figma.com/design/690j5hwjbQgDM1NfCRsPGv/%EB%85%B8%ED%8B%B0%EB%B8%8C-%EB%B0%98%EC%9D%91%ED%98%95?node-id=1-1614&t=edwpuMvVLMf6hZGW-1',
   caseStudy: {
     projectName: 'NOTIVE',

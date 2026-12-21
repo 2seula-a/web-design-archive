@@ -379,6 +379,7 @@
   }
 
   .primary-button,
+  .planning-button,
   .disabled-button {
     justify-content: center;
     text-align: center;

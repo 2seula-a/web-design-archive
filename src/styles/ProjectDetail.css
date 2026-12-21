@@ -228,7 +228,8 @@
   font-size: 13px;
 }
 
-.figma-button {
+.figma-button,
+.planning-button {
   padding: 13px 20px;
   display: inline-flex;
   align-items: center;
@@ -241,7 +242,8 @@
   transition: background .25s ease, border-color .25s ease;
 }
 
-.figma-button:hover {
+.figma-button:hover,
+.planning-button:hover {
   background: var(--color-button-hover);
 }
 
@@ -691,7 +693,8 @@
   }
 
   .case-link-row .primary-button,
-  .case-link-row .figma-button {
+  .case-link-row .figma-button,
+  .case-link-row .planning-button {
     width: 100%;
     justify-content: center;
   }

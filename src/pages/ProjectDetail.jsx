@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, FileText } from "lucide-react";
 import { Link, useParams } from "react-router-dom";
 import { projects } from "../data/projects";
 import CaseStudyDetail from "../components/CaseStudyDetail";
@@ -104,6 +104,16 @@ export default function ProjectDetail() {
             </section>
           </div>
           <div className="detail-actions video-detail-actions">
+            {project.notionUrl && (
+              <a
+                className="planning-button"
+                href={project.notionUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                PROJECT PLANNING <FileText size={18} />
+              </a>
+            )}
             <Link className="text-link" to="/">
               <ArrowLeft size={17} /> 프로젝트 목록으로 돌아가기
             </Link>
@@ -180,6 +190,17 @@ export default function ProjectDetail() {
                 </a>
               )}
 
+              {project.notionUrl && (
+                <a
+                  className="planning-button"
+                  href={project.notionUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  PROJECT PLANNING <FileText size={18} />
+                </a>
+              )}
+
               {project.pdfUrl && (
                 <a
                   className="primary-button"
@@ -214,7 +235,8 @@ export default function ProjectDetail() {
               {!project.websiteUrl &&
                 !project.pdfUrl &&
                 !project.previewUrl &&
-                !project.figmaUrl && (
+                !project.figmaUrl &&
+                !project.notionUrl && (
                   <span className="disabled-button">
                     프로젝트 링크 추후 입력
                   </span>

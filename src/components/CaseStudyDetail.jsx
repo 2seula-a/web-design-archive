@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, FileText } from "lucide-react";
 import { Link } from "react-router-dom";
 import ImageLightbox from "./ImageLightbox";
 
@@ -143,6 +143,7 @@ export default function CaseStudyDetail({ project }) {
           <p>{caseStudy.linkDescription ?? "실제 구현된 반응형 웹사이트를 확인할 수 있습니다."}</p>
           <div className="project-action-links">
             {project.websiteUrl && <a className="primary-button" href={project.websiteUrl} target="_blank" rel="noopener noreferrer">{caseStudy.websiteLabel ?? "실제 웹사이트 방문"} <ArrowUpRight size={18} /></a>}
+            {project.notionUrl && <a className="planning-button" href={project.notionUrl} target="_blank" rel="noopener noreferrer">PROJECT PLANNING <FileText size={18} /></a>}
             {project.previewUrl && <a className="primary-button" href={project.previewUrl} target="_blank" rel="noopener noreferrer">{caseStudy.previewLabel ?? "프로젝트 미리보기"} <ArrowUpRight size={18} /></a>}
             {project.figmaUrl && <a className="figma-button" href={project.figmaUrl} target="_blank" rel="noopener noreferrer">{caseStudy.resourceLabel ?? "관련 자료 보기"} <ArrowUpRight size={18} /></a>}
           </div>
