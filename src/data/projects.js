@@ -3,6 +3,87 @@ const BASE = import.meta.env.BASE_URL
 
 export const projects = [
   {
+    slug: 'sambo',
+    period: '2026.12.23 – 2026.12.24',
+    title: 'SAMBO',
+    categories: ['Personal', 'Redesign', 'Corporate'],
+    type: '기업 홈페이지 리디자인',
+    description: 'MATERIAL TO VALUE',
+    image: `${BASE}images/sambo-thumbnail.webp`,
+    alt: '골판지 소재의 질감과 기업 이미지를 담은 SAMBO 홈페이지 리디자인 썸네일',
+    introduction: '기존 삼보판지 홈페이지의 정보 구조와 시각적 구성을 개선한 개인 포트폴리오용 비공식 기업 홈페이지 리뉴얼 프로젝트입니다. 골판지 소재의 질감과 제품 정보 중심의 레이아웃을 활용해 기업의 전문성과 브랜드 정체성을 표현했습니다.',
+    concept: 'MATERIAL TO VALUE',
+    colors: ['#003B71', '#152536', '#B99A72', '#F2EFE9', '#FFFFFF'],
+    tools: ['Figma', 'React', 'JavaScript', 'CSS', 'GitHub Pages'],
+    fullImage: `${BASE}images/sambo-thumbnail.webp`,
+    websiteUrl: 'https://2seula-a.github.io/sambo-redesign/',
+    githubUrl: 'https://github.com/2seula-a/sambo-redesign',
+    notionUrl: 'https://app.notion.com/p/44011c694e2a805498b0dbf4de099722?source=copy_link',
+    caseStudy: {
+      projectName: 'SAMBO',
+      projectType: '기업 홈페이지 리디자인',
+      objective: 'MATERIAL TO VALUE — 소재의 가치와 기업의 전문성을 명확하게 전달하는 반응형 기업 홈페이지 설계',
+      role: '개인 프로젝트 100% · 정보 구조 개선, UI/UX 디자인, 반응형 웹 개발',
+      backgroundTitle: 'BACKGROUND & GOAL',
+      backgroundHeading: '프로젝트 소개 및 리디자인 방향',
+      background: '기존 삼보판지 홈페이지의 정보 구조와 시각적 구성을 개선하고, 골판지 소재의 질감과 제품 정보를 중심으로 기업의 전문성과 브랜드 정체성을 전달하고자 했습니다. 본 작업은 개인 포트폴리오를 위해 제작한 비공식 리디자인입니다.',
+      backgroundItems: [
+        '소재와 산업 특성을 반영한 브랜드 이미지 강화',
+        '제품 정보를 빠르게 탐색할 수 있는 정보 구조 설계',
+        '다양한 화면 환경에서 일관된 사용 경험 제공',
+      ],
+      strategyTitle: 'PROJECT GOAL',
+      strategyHeading: '정보 전달과 브랜드 경험 개선',
+      goals: [
+        { title: 'Identity', description: '골판지의 단면과 질감을 시각 언어로 활용해 산업적 특성과 브랜드 정체성을 표현했습니다.' },
+        { title: 'Explore', description: '원단과 상자를 구분하고 필터와 탭을 제공해 필요한 제품을 효율적으로 탐색하도록 구성했습니다.' },
+        { title: 'Responsive', description: 'PC, 태블릿, 모바일에 맞춰 콘텐츠와 내비게이션을 최적화했습니다.' },
+      ],
+      goalNote: '정보 구조 개선부터 Figma UI 설계, React 기반 반응형 웹 개발과 GitHub Pages 배포까지 개인 프로젝트로 진행했습니다.',
+      solutionHeading: '소재에서 제품 탐색까지 연결한 기업 경험',
+      solutions: [
+        {
+          title: '소재의 질감을 활용한 브랜드 아이덴티티 강화',
+          problemLabel: 'DESIGN SOLUTION',
+          problem: '골판지의 단면과 질감을 활용한 이미지 및 컬러 시스템으로 기업의 산업적 특성과 브랜드 정체성을 시각적으로 표현했습니다.',
+          image: `${BASE}images/SAMBO_SOLUTION01.webp`,
+          imageAlt: '골판지 소재의 질감과 컬러 시스템을 적용한 SAMBO 브랜드 화면',
+        },
+        {
+          title: '제품 탐색 중심의 정보 구조 개선',
+          problemLabel: 'DESIGN SOLUTION',
+          problem: '골판지 원단과 상자를 구분하고 제품별 필터와 탭을 제공하여 사용자가 필요한 제품 정보를 효율적으로 탐색하도록 구성했습니다.',
+          image: `${BASE}images/SAMBO_SOLUTION02.webp`,
+          imageAlt: '제품별 필터와 탭으로 구성한 SAMBO 제품 탐색 화면',
+        },
+        {
+          title: '반응형 레이아웃 및 사용자 편의성 개선',
+          problemLabel: 'DESIGN SOLUTION',
+          problem: 'PC, 태블릿, 모바일 환경에 맞춰 콘텐츠 배치, 텍스트 크기, 여백 및 내비게이션을 최적화했습니다.',
+          image: `${BASE}images/SAMBO_SOLUTION03.webp`,
+          imageAlt: 'PC와 모바일 환경에 최적화된 SAMBO 반응형 화면',
+        },
+      ],
+      designSystem: {
+        direction: 'MATERIAL TO VALUE 콘셉트 아래 기업을 상징하는 블루, 골판지 소재를 연상시키는 브라운과 뉴트럴 컬러를 조합했습니다.',
+        typography: '굵기와 크기의 대비로 기업 메시지, 제품명, 상세 정보의 위계를 명확하게 구성했습니다.',
+        ui: '제품 필터, 탭, 카드와 구조적인 그리드를 반복 적용해 다양한 제품 정보를 일관되게 탐색하도록 설계했습니다.',
+        responsive: 'PC, 태블릿, 모바일에 따라 콘텐츠 배치, 텍스트 크기, 여백과 내비게이션 방식을 조정했습니다.',
+      },
+      outcomes: [
+        '산업 소재의 특성을 반영한 기업 브랜드 경험 구축',
+        '원단과 상자 제품군을 구분한 탐색 중심 정보 구조 설계',
+        '제품별 필터와 탭을 활용한 정보 접근성 개선',
+        'React 기반 반응형 웹 개발 및 GitHub Pages 배포',
+      ],
+      reflections: [
+        '기업의 산업적 특성을 소재, 컬러와 레이아웃으로 일관되게 표현하는 과정을 경험했습니다.',
+        '다양한 제품 정보를 사용자 관점에서 분류하고 반응형 탐색 구조로 구현했습니다.',
+      ],
+      linkDescription: '개인 포트폴리오용 비공식 리디자인 웹사이트와 소스 코드, 프로젝트 기획 내용을 확인할 수 있습니다.',
+    },
+  },
+  {
     slug: 'kinetic',
     period: '2026.11 ~ 2026.12',
     title: 'KINETIC',
@@ -16,6 +97,7 @@ export const projects = [
     tools: ['React', 'JavaScript', 'CSS', 'GitHub Pages'],
     fullImage: `${BASE}images/kinetic-thumbnail.webp`,
     websiteUrl: 'https://2seula-a.github.io/kinetic/',
+    githubUrl: 'https://github.com/2seula-a/kinetic.git',
     notionUrl: 'https://app.notion.com/p/KINETIC-43a11c694e2a80509df1e57fa45ad7d5?pvs=21',
     caseStudy: {
       projectName: 'KINETIC',
@@ -93,6 +175,7 @@ export const projects = [
     tools: ['React', 'Vite', 'JavaScript', 'CSS', 'Figma'],
     fullImage: `${BASE}images/little-joys.png`,
     websiteUrl: 'https://2seula-a.github.io/little-joys/',
+    githubUrl: 'https://github.com/2seula-a/little-joys.git',
     notionUrl: 'https://app.notion.com/p/LITTLE-JOYS-40111c694e2a80af8009febee07b0dcc?pvs=21',
     caseStudy: {
       projectName: 'LITTLE JOYS',
@@ -165,6 +248,7 @@ export const projects = [
     tools: ['HTML', 'CSS', 'JavaScript', 'Figma'],
     fullImage: `${BASE}images/mailbox-110.png`,
     websiteUrl: 'https://2seula-a.github.io/mailbox-110/',
+    githubUrl: 'https://github.com/2seula-a/mailbox-110.git',
     notionUrl: 'https://app.notion.com/p/110-40511c694e2a80019519fec9a9bf9ecf?pvs=21',
     caseStudy: {
       projectName: 'MAILBOX 110',
@@ -231,6 +315,7 @@ export const projects = [
   tools: ['React', 'Vite', 'JavaScript', 'CSS', 'Figma'],
   fullImage: `${BASE}images/elune.png`,
   websiteUrl: 'https://2seula-a.github.io/elune/',
+  githubUrl: 'https://github.com/2seula-a/elune.git',
   notionUrl: 'https://app.notion.com/p/ELUNE-41111c694e2a805b8244e56bcecf5644?pvs=21',
   caseStudy: {
     projectName: 'ELUNE',
@@ -300,6 +385,7 @@ export const projects = [
   tools: ['React', 'Vite', 'JavaScript', 'CSS'],
   fullImage: `${BASE}images/Yeoul-Hospital.png`,
   websiteUrl: 'https://2seula-a.github.io/yeoul-hospital/',
+  githubUrl: 'https://github.com/2seula-a/yeoul-hospital.git',
   notionUrl: 'https://app.notion.com/p/41111c694e2a80afab52e58cc56848fc?pvs=21',
   caseStudy: {
     projectName: 'YEOUL HOSPITAL',
@@ -407,6 +493,7 @@ export const projects = [
   tools: ['React', 'Vite', 'JavaScript', 'CSS'],
   fullImage: `${BASE}images/PUREVEIL.png`,
   websiteUrl: 'https://2seula-a.github.io/pureveil/',
+  githubUrl: 'https://github.com/2seula-a/pureveil.git',
   notionUrl: 'https://app.notion.com/p/PUREVEIL-41111c694e2a805aac55e7278e3767de?pvs=21',
   caseStudy: {
     projectName: 'PUREVEIL',

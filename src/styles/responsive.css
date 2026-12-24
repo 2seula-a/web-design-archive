@@ -379,6 +379,7 @@
   }
 
   .primary-button,
+  .github-button,
   .planning-button,
   .disabled-button {
     justify-content: center;

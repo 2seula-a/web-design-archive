@@ -229,6 +229,7 @@
 }
 
 .figma-button,
+.github-button,
 .planning-button {
   padding: 13px 20px;
   display: inline-flex;
@@ -243,6 +244,7 @@
 }
 
 .figma-button:hover,
+.github-button:hover,
 .planning-button:hover {
   background: var(--color-button-hover);
 }
@@ -694,6 +696,7 @@
 
   .case-link-row .primary-button,
   .case-link-row .figma-button,
+  .case-link-row .github-button,
   .case-link-row .planning-button {
     width: 100%;
     justify-content: center;
