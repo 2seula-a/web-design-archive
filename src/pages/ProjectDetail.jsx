@@ -42,7 +42,7 @@ export default function ProjectDetail() {
       {project.caseStudy ? (
         <>
           <div className="detail-visual case-hero-visual">
-            <ImageLightbox src={project.image} alt={project.alt} />
+            <ImageLightbox src={project.fullImage ?? project.image} alt={project.alt} />
           </div>
           <CaseStudyDetail project={project} />
         </>
